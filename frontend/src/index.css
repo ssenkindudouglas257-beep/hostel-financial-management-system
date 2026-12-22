@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@theme {
+  --font-sans: "IBM Plex Sans", system-ui, sans-serif;
+  --color-ink: #14243a; --color-brand: #0f6b5c; --color-mist: #f3f5f7; --color-line: #d8dee6;
+  --color-muted: #566275; --color-paid: #17663a; --color-partial: #8a5300; --color-unpaid: #a32626; --color-info: #24528f;
+}
+body { @apply bg-mist text-ink font-sans antialiased; }
+:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 2px; }
+.btn { @apply rounded-md bg-brand px-4 py-2 font-medium text-white disabled:opacity-50; }
+.btn-quiet { @apply rounded-md border border-line bg-white px-3 py-2 disabled:opacity-50; }
+.field { @apply mt-1 w-full rounded-md border border-line bg-white px-3 py-2; }
+.panel { @apply rounded-lg border border-line bg-white p-5; }
+.money { @apply text-right tabular-nums whitespace-nowrap; }
+.total { border-bottom: 3px double currentColor; }
